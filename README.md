@@ -1,4 +1,4 @@
-[![Muhammad Usama — Senior Full-Stack & AI Engineer](assets/profile.svg)](https://muhammadusama64874.github.io/Portfolio/)
+[![Muhammad Usama — Senior Full-Stack & AI Engineer](assets/profile-intro.svg)](https://muhammadusama64874.github.io/Portfolio/)
 
 <div align="center">
 
