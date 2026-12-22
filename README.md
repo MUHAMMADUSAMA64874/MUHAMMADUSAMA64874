@@ -1,76 +1,43 @@
-<div align="center">
+[![Muhammad Usama — Senior Full-Stack & AI Engineer](assets/profile.svg)](https://muhammadusama64874.github.io/Portfolio/)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=C8FF2E&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Muhammad+Usama+%F0%9F%91%8B;Full-Stack+WordPress+Developer;AI+Automation+Engineer+(n8n+%C2%B7+Python+%C2%B7+LLMs);Open+to+remote+roles+%C2%B7+0-day+notice" alt="Typing intro" />
+**[Portfolio](https://muhammadusama64874.github.io/Portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/muhammad-usama-5996bb24b/)** · **[Workflow library](https://muhammadusama64874.github.io/Portfolio/n8n-hub.html)**<br/>Karachi, Pakistan · Open to remote roles
 
-**Karachi, Pakistan · Remote worldwide · Available now**
+I build web apps with **React, Laravel and WordPress** and use **Python** for APIs and machine learning. I’ve shipped **81+ workflows** with n8n and Make.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-c8ff2e?style=for-the-badge&logo=googlechrome&logoColor=black)](https://muhammadusama64874.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-usama-5996bb24b/)
-[![Email](https://img.shields.io/badge/tahir12721@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tahir12721@gmail.com)
-[![CV](https://img.shields.io/badge/Download_CV-111?style=for-the-badge&logo=readthedocs&logoColor=white)](https://muhammadusama64874.github.io/Portfolio/Muhammad-Usama-CV.pdf)
+For [monthly reporting](https://muhammadusama64874.github.io/Portfolio/#project-n8n-workflow-hub), I kept the arithmetic in code. A local model running through Ollama prepares chart data from those figures. The workflow builds a Google Slides deck and logs delivery.
 
-</div>
+## Selected work
 
----
+### [Minesweeper AI](https://github.com/MUHAMMADUSAMA64874/minesweeper-ml) · Python, PyTorch
 
-### 👨‍💻 About me
+On the same **1,000 expert boards**, my hybrid solver won **389 games**, up from **196** for the rules-only baseline. The solver uses logic to find safe moves, calculates exact mine probabilities when feasible, and falls back to a neural network for larger groups of cells.
 
-I build **WordPress, WooCommerce and Shopify sites that ship fast and rank well**, and **automations that replace manual work** — n8n, Make.com, Python and local / cloud LLMs.
+[Solver](https://github.com/MUHAMMADUSAMA64874/minesweeper-ml/blob/main/agents/hybrid_agent.py) · [Evaluation code](https://github.com/MUHAMMADUSAMA64874/minesweeper-ml/blob/main/evaluate.py) · [Benchmark results](https://github.com/MUHAMMADUSAMA64874/minesweeper-ml/blob/main/results/comparison_expert.csv)
 
-- 🌍 **35 live client sites** for UK, US, EU and Pakistani businesses
-- 🔁 **Joomla → WordPress migration** for Chef Academy of London: 6 languages, 3,474 SEO redirects, 72 Stripe flows audited
-- 🤖 **81+ production automations** — SEO reporting, content publishing, SERP tracking, WhatsApp helpdesk, invoice extraction
-- 🧩 **Custom plugins** — course booking & waitlists, employee directory, certificate generator
-- ⚡ Page speed work that cut load times by **40–60%**
-- 🎓 BS Computer Science, KIET (2022–2026)
+### [Document search](https://muhammadusama64874.github.io/Portfolio/n8n-hub.html#vector-database-b03d8a39) · n8n, Supabase
 
-### 🛠️ Tech stack
+I built a 16-node retrieval-augmented generation (RAG) workflow for answering questions about PDFs. Gemini embeds the passages, Supabase retrieves the closest matches, and Claude drafts an answer using those passages.
 
-<p>
-<img src="https://skillicons.dev/icons?i=wordpress,php,js,python,nodejs,express,laravel,html,css,mysql,postgres,mongodb,supabase,docker,git,github,vscode&perline=17" alt="Tech icons" />
-</p>
+### Course bookings · PHP, MySQL
 
-**Automation & AI:** n8n · Make.com · OpenAI · Claude · Gemini · Ollama / Llama 3.2 · Prompt engineering  
-**CMS & e-commerce:** WordPress (custom themes & plugins) · WooCommerce · Shopify / Liquid · ACF Pro · Polylang Pro · Elementor Pro · WP Rocket · Rank Math  
-**Scraping & data:** Playwright · Puppeteer · Cheerio · Apify · DataForSEO  
-**Cloud:** DigitalOcean · Cloudways · cPanel · Docker
+I led a six-language migration from Joomla to WordPress and mapped **3,474 legacy URLs**. My plugin checks seats for the selected date. If the class is full, it offers a waitlist and alerts admissions when the fifth request arrives.
 
-### 🚀 Featured work
+[Try the booking demo](https://muhammadusama64874.github.io/Portfolio/#project-chef-academy) · [Routing code](https://github.com/MUHAMMADUSAMA64874/Portfolio/blob/main/js/booking-example.js)
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Chef Academy of London**](https://chefacademyoflondon.com/en/) | Enterprise Joomla → WordPress migration, 6 languages | WordPress · Polylang · Stripe |
-| [**n8n Workflow Hub**](https://muhammadusama64874.github.io/Portfolio/n8n-hub.html) | Library of production automation pipelines | n8n · LLMs · APIs |
-| [**Seaholm Automatic**](https://seaholmautomatic.com/) | Luxury watch storefront | Shopify · Liquid |
-| [**Commander Safeguard Museum**](https://muhammadusama64874.github.io/Portfolio/commander-safeguard/) | Restored 2005–2016 Flash-era site with playable games | Node.js · Ruffle |
-| **ASL Gesture Interpreter** | Real-time sign-language recognition on Android | Java · MediaPipe · TFLite |
-| [**All 90 projects →**](https://muhammadusama64874.github.io/Portfolio/#archive) | Every client site, plugin and experiment | |
+## More projects
 
-### 📊 GitHub stats
+- [QRlytics](https://muhammadusama64874.github.io/Portfolio/#project-qrlytics) — A Laravel and MySQL dashboard for changing where printed QR codes lead and tracking scans by campaign. Staging preview.
+- [Interactive steel workshop](https://muhammadusama64874.github.io/Portfolio/#project-seercon) — A Three.js model with a moving crane and an exploded view. I rendered both views as images for devices without WebGL.
+- [On-device ASL prototype](https://muhammadusama64874.github.io/Portfolio/#project-asl-gesture-interpreter) — An Android camera app that recognises individual hand shapes with MediaPipe and TensorFlow Lite.
+- [Background removal API](https://github.com/MUHAMMADUSAMA64874/bg-removal-service/blob/main/app.py) — A Dockerised FastAPI service that reuses the inference session across image uploads.
 
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MUHAMMADUSAMA64874&theme=github_dark" alt="GitHub profile details and contribution graph" />
-</p>
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MUHAMMADUSAMA64874&theme=github_dark" alt="GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MUHAMMADUSAMA64874&theme=github_dark" alt="Repositories per language" />
-</p>
-<p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=MUHAMMADUSAMA64874&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
-</p>
+## Open source
 
-### 🐍 Contribution snake
+- [WAHA #2425](https://github.com/devlikeapro/waha/pull/2425) · **Merged** — I corrected the OpenAPI schema so clients can handle messages without `mediaUrl`.
+- [Anti-slop #83](https://github.com/miqdadbadjuber/anti-slop/pull/83) and [#87](https://github.com/miqdadbadjuber/anti-slop/pull/87) — I wrote regression tests for failed skill updates and proposed fixes for CSS paths and screenshot masks across page states.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg?v=50992221714" />
   <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg?v=50992221714" />
   <img alt="Snake eating my GitHub contributions" src="assets/github-snake.svg?v=50992221714" />
 </picture>
-
----
-
-<div align="center">
-
-**Hiring for WordPress, Shopify or automation work?** → [tahir12721@gmail.com](mailto:tahir12721@gmail.com) · I reply within 24 hours.
-
-</div>
