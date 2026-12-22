@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="272" viewBox="0 0 1120 272" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="318" viewBox="0 0 1120 318" role="img" aria-labelledby="title">
   <title id="title">Muhammad Usama — Senior Full-Stack &amp; AI Engineer</title>
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#3d493a"/></pattern>
     <linearGradient id="shade"><stop offset="0" stop-color="#10110f"/><stop offset=".6" stop-color="#10110f" stop-opacity="0"/></linearGradient>
   </defs>
-  <rect width="1120" height="272" rx="14" fill="#10110f"/>
-  <rect x="496" width="624" height="272" fill="url(#grid)"/>
-  <rect x="496" width="624" height="272" fill="url(#shade)"/>
+  <rect width="1120" height="318" rx="14" fill="#10110f"/>
+  <rect x="496" width="624" height="318" fill="url(#grid)"/>
+  <rect x="496" width="624" height="318" fill="url(#shade)"/>
   <!-- Projected cross-sections of a torus, ordered from back to front. -->
-  <g transform="translate(848 136) scale(1 .84)" fill="#10150f" stroke-width="1.4">
+  <g transform="translate(848 159) scale(1 .96)" fill="#10150f" stroke-width="1.4">
     <circle r="1" vector-effect="non-scaling-stroke" transform="matrix(-45.34 -24.23 -1.14 69.82 -108.83 -61.13)" stroke="#527138"/>
     <circle r="1" vector-effect="non-scaling-stroke" transform="matrix(45.34 -24.23 6.72 41.45 108.83 -85.32)" stroke="#b0e53d"/>
     <circle r="1" vector-effect="non-scaling-stroke" transform="matrix(-43.91 -25.21 -2.56 69.61 -105.39 -60.81)" stroke="#506f38"/>
@@ -191,10 +191,58 @@
     <circle fill="#c2fa40" cx="72" cy="28.5" r="4"/>
   </g>
   <g font-family="Arial, Liberation Sans, sans-serif" fill="#f5f5ee">
-    <text x="137" y="60" font-weight="600" font-size="24" letter-spacing="-.4">Muhammad Usama</text>
+    <text x="137" y="60" font-weight="600" font-size="24" letter-spacing="-.4">Hi, I'm Muhammad Usama</text>
     <g font-size="66" letter-spacing="-2.6" font-weight="bold">
       <text x="42" y="151">Senior Full-Stack</text>
       <text x="42" y="220"><tspan fill="#c2fa40">&amp;</tspan> AI Engineer</text>
+    </g>
+  </g>
+  <clipPath id="caption"><rect x="0" y="-26" width="439" height="34"/></clipPath>
+  <style>
+    .line { opacity: 0 }
+    .second { opacity: 1 }
+    .cover { visibility: hidden }
+    @media (prefers-reduced-motion: no-preference) {
+      .line { animation: show 15s linear infinite }
+      .line .cover { visibility: visible; animation-duration: 15s; animation-iteration-count: infinite }
+      .first .cover { animation-name: type0 }
+      .second .cover { animation-name: type1 }
+      .third .cover { animation-name: type2 }
+      .line .cursor { animation: blink 1s steps(2, end) infinite }
+      .first, .first .cover { animation-delay: -7s }
+      .second, .second .cover { animation-delay: -2s }
+      .third, .third .cover { animation-delay: -12s }
+      @keyframes show { 0%,33.32% { opacity:1 } 33.33%,100% { opacity:0 } }
+      @keyframes type0 { 0% { transform: translateX(0) } 10%,28% { transform: translateX(306px) } 33%,100% { transform: translateX(0) } }
+      @keyframes type1 { 0% { transform: translateX(0) } 10%,28% { transform: translateX(434px) } 33%,100% { transform: translateX(0) } }
+      @keyframes type2 { 0% { transform: translateX(0) } 10%,28% { transform: translateX(354px) } 33%,100% { transform: translateX(0) } }
+      @keyframes blink { 50% { opacity:0 } }
+    }
+  </style>
+  <g transform="translate(45 278)" font-family="Consolas, Liberation Mono, monospace" font-size="26" fill="#c2fa40">
+    <text font-weight="bold">&gt;</text>
+    <g transform="translate(30)" clip-path="url(#caption)">
+      <g class="line first">
+        <text textLength="304" lengthAdjust="spacingAndGlyphs">WordPress &amp; Shopify</text>
+        <g class="cover" style="animation-timing-function:steps(19,end)">
+          <rect x="0" y="-26" width="450" height="34" fill="#10110f"/>
+          <path class="cursor" d="M1 -22V4" stroke="#c2fa40" stroke-width="2"/>
+        </g>
+      </g>
+      <g class="line second">
+        <text textLength="432" lengthAdjust="spacingAndGlyphs">AI search &amp; computer vision</text>
+        <g class="cover" style="animation-timing-function:steps(27,end)">
+          <rect x="0" y="-26" width="450" height="34" fill="#10110f"/>
+          <path class="cursor" d="M1 -22V4" stroke="#c2fa40" stroke-width="2"/>
+        </g>
+      </g>
+      <g class="line third">
+        <text textLength="352" lengthAdjust="spacingAndGlyphs">n8n &amp; API integrations</text>
+        <g class="cover" style="animation-timing-function:steps(22,end)">
+          <rect x="0" y="-26" width="450" height="34" fill="#10110f"/>
+          <path class="cursor" d="M1 -22V4" stroke="#c2fa40" stroke-width="2"/>
+        </g>
+      </g>
     </g>
   </g>
 </svg>
