@@ -10,29 +10,31 @@
 
 </div>
 
-## 👋 About me
+I build **full-stack applications and AI tools** for e-commerce, reporting and document search. I’ve shipped **81+ workflows** with n8n and Make. I also led a six-language migration from Joomla to WordPress and mapped **3,474 legacy URLs**.
 
-I build web apps, online stores and AI tools. My work ranges from a WordPress plugin that manages course waitlists to an Android app that recognises hand shapes on the device.
+## 🔀 Open-source contributions
 
-- 🌍 I led a **six-language** migration from Joomla to WordPress and mapped **3,474 legacy URLs**.
-- ⚙️ I shipped **81+ workflows** with n8n and Make for reporting, order processing and document search.
-- 🎓 **BS Computer Science** · KIET, 2022–2026
+- **[Anti-slop v4.1.5](https://github.com/miqdadbadjuber/anti-slop/releases/tag/v4.1.5)** · I fixed how Live Link resolves CSS after redirects and applies screenshot masks. I also added regression tests and CI checks. Both [#83](https://github.com/miqdadbadjuber/anti-slop/pull/83) and [#87](https://github.com/miqdadbadjuber/anti-slop/pull/87) shipped in this release.
+- **[WAHA](https://github.com/devlikeapro/waha/pull/2425)** · My merged OpenAPI change lets generated clients handle messages without `mediaUrl`. I also [co-authored the MCP fix](https://github.com/devlikeapro/waha/commit/26336091a8f8b8e48c6bef22eb56f61fe13c8888) that returns HTTP 405 for unsupported GET and DELETE requests.
 
-## 🛠️ Tech stack
-
-<p><img src="https://skillicons.dev/icons?i=react,js,threejs,python,pytorch,fastapi,php,laravel,wordpress,mysql,supabase,docker&amp;perline=12" alt="React, JavaScript, Three.js, Python, PyTorch, FastAPI, PHP, Laravel, WordPress, MySQL, Supabase and Docker"></p>
-
-**Web & commerce** · React, Three.js, Laravel, WordPress, WooCommerce, Shopify Liquid<br>
-**AI & automation** · Python, PyTorch, MediaPipe, vector search, Ollama, n8n, Make<br>
-**APIs & data** · FastAPI, webhooks, MySQL, PostgreSQL, Supabase, Docker
-
-## 🚀 Featured work
+## 🚀 Selected projects
 
 ### [Minesweeper AI](https://github.com/MUHAMMADUSAMA64874/minesweeper-ml) · Python & PyTorch
 
-My hybrid solver won **389 games** on **1,000 expert boards**. The rules-only solver won **196** on the same boards. The solver calculates exact mine probabilities when feasible. A neural network estimates risk for larger groups of cells.
+My hybrid solver won **389 of 1,000 expert games**. The rules-only solver won **196** on the same boards. It computes exact probabilities where feasible and uses a neural network to estimate risk on larger groups of cells.
 
-[Solver](https://github.com/MUHAMMADUSAMA64874/minesweeper-ml/blob/main/agents/hybrid_agent.py) · [Evaluation code](https://github.com/MUHAMMADUSAMA64874/minesweeper-ml/blob/main/evaluate.py) · [Benchmark results](https://github.com/MUHAMMADUSAMA64874/minesweeper-ml/blob/main/results/comparison_expert.csv)
+[Benchmark CSV](https://github.com/MUHAMMADUSAMA64874/minesweeper-ml/blob/main/results/comparison_expert.csv) · [Solver](https://github.com/MUHAMMADUSAMA64874/minesweeper-ml/blob/main/agents/hybrid_agent.py) · [Evaluation code](https://github.com/MUHAMMADUSAMA64874/minesweeper-ml/blob/main/evaluate.py)
+
+| Project | What it does |
+| --- | --- |
+| [Order processing · n8n](https://github.com/MUHAMMADUSAMA64874/n8n-E-commerce-Order-Processor) | Validates incoming orders, checks inventory and routes low-stock items for attention before fulfilment. |
+| [WristLab · D Watch 7](https://github.com/MUHAMMADUSAMA64874/Dwatch7) | Displays live Bluetooth telemetry and documents how I decoded the watch protocol. Includes 20 browser games. |
+| [Background removal · FastAPI](https://github.com/MUHAMMADUSAMA64874/bg-removal-service) | Reuses a single inference session to process image uploads. Includes a browser test page and Docker setup. |
+| [Hand tracking · MediaPipe](https://github.com/MUHAMMADUSAMA64874/hand_detection_game) | Turns a fingertip tracked by the camera into a game controller in the browser. |
+| [ESP32 controller · BLE](https://github.com/MUHAMMADUSAMA64874/Game-Contorller-ESP32) | Pairs a wireless gamepad with a PC or phone. Includes firmware, wiring instructions and a Python tester. |
+
+<details>
+<summary><strong>More work in commerce, AI and 3D</strong></summary>
 
 | Project | What I built |
 | --- | --- |
@@ -42,26 +44,29 @@ My hybrid solver won **389 games** on **1,000 expert boards**. The rules-only so
 | [3D workshop](https://muhammadusama64874.github.io/Portfolio/#project-seercon) | An interactive Three.js workshop with a moving crane, an exploded view and image fallbacks for devices without WebGL. |
 | [ASL prototype](https://muhammadusama64874.github.io/Portfolio/#project-asl-gesture-interpreter) | An Android app that recognises hand shapes on the phone with MediaPipe and TensorFlow Lite. |
 | [QRlytics](https://muhammadusama64874.github.io/Portfolio/#project-qrlytics) | A Laravel dashboard for editing QR destinations and tracking campaign scans. Staging preview. |
-| [Image API](https://github.com/MUHAMMADUSAMA64874/bg-removal-service/blob/main/app.py) | A FastAPI service that reuses one inference session to remove backgrounds across uploads. |
 
-[Explore all projects →](https://muhammadusama64874.github.io/Portfolio/#archive)
+</details>
 
-## 🔀 Open source
+[Explore the portfolio →](https://muhammadusama64874.github.io/Portfolio/#archive) · [Browse automation workflows →](https://muhammadusama64874.github.io/Portfolio/n8n-hub.html)
 
-- [WAHA #2425](https://github.com/devlikeapro/waha/pull/2425) · **Merged** — I corrected the OpenAPI schema so clients can handle messages without `mediaUrl`.
-- [Anti-slop #83](https://github.com/miqdadbadjuber/anti-slop/pull/83) · I added regression tests for malformed requests, empty image comparisons and failed updates.
-- [Anti-slop #87](https://github.com/miqdadbadjuber/anti-slop/pull/87) · I proposed fixes for relative CSS paths after redirects and screenshot masks across page states.
+## 🛠️ Tech stack
+
+<p><img src="https://skillicons.dev/icons?i=react,js,threejs,python,pytorch,fastapi,php,laravel,wordpress,mysql,supabase,docker&amp;perline=12" alt="React, JavaScript, Three.js, Python, PyTorch, FastAPI, PHP, Laravel, WordPress, MySQL, Supabase and Docker"></p>
+
+**Web & commerce** · React, Three.js, Laravel, WordPress, WooCommerce, Shopify Liquid<br>
+**AI & automation** · Python, PyTorch, MediaPipe, vector search, Ollama, n8n, Make<br>
+**APIs & data** · FastAPI, webhooks, MySQL, PostgreSQL, Supabase, Docker
+
+**BS Computer Science** · KIET, 2022–2026
 
 ## 📊 GitHub activity
 
 <p align="center">
-  <img width="400" src="assets/github-stats.svg" alt="GitHub rank, commits, pull requests, issues, stars and repositories contributed to">
-  <img width="400" src="assets/github-streak.svg" alt="Total GitHub contributions, current streak and longest streak">
+  <img width="400" src="assets/github-stats.svg?v=8f7085807143" alt="GitHub rank, commits, pull requests, code reviews, issues, stars and repositories contributed to">
+  <img width="400" src="assets/github-streak.svg?v=fd3eb30e43d3" alt="Total GitHub contributions, current streak and longest streak">
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MUHAMMADUSAMA64874&amp;theme=github_dark" alt="GitHub contribution history for Muhammad Usama">
-</p>
+<p align="center"><a href="https://github.com/MUHAMMADUSAMA64874#js-contribution-activity">Contribution history</a> · <a href="https://github.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/actions/workflows/snake.yml">Daily refresh</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg?v=51904892340" />

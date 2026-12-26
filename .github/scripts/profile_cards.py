@@ -1,4 +1,5 @@
 """Refresh profile cards from public metrics. Never commit a provider's raw SVG."""
+from hashlib import sha256
 from pathlib import Path
 import re
 from urllib.request import Request, urlopen
@@ -6,8 +7,8 @@ import xml.etree.ElementTree as ET
 
 ASSETS = Path(__file__).resolve().parents[2] / "assets"
 USER = "MUHAMMADUSAMA64874"
-RANK = f"https://github-readme-stats-fast.vercel.app/api?username={USER}&show=reviews&disable_animations=true"
-STREAK = f"https://streak-stats.demolab.com/?user={USER}&disable_animations=true"
+RANK = f"https://github-readme-stats-fast.vercel.app/api?username={USER}&show=reviews&disable_animations=true&show_icons=true&rank_icon=default"
+STREAK = f"https://streak-stats.demolab.com/?user={USER}&disable_animations=true&theme=dark&mode=daily"
 LIME, WHITE, GREY = "#c2fa40", "#f2f5ed", "#b1bbad"
 
 
@@ -49,9 +50,9 @@ def card(title, parts):
 def stats(root):
     nodes = {e.get("data-testid"): (e.text or "").strip() for e in root.iter() if e.get("data-testid")}
     grade = checked(r"S|[ABC][+-]?", nodes["level-rank-icon"])
-    year = re.search(r"Total Commits \(([0-9]{4})\)", " ".join(root.itertext())).group(1)
-    rows = [(f"Commits ({year})", "commits"), ("Pull requests", "prs"),
-            ("Issues", "issues"), ("Stars earned", "stars"), ("Repos contributed to (1y)", "contribs")]
+    rows = [("Commits (1y)", "commits"), ("Pull requests", "prs"),
+            ("PR reviews (1y)", "reviews"), ("Issues", "issues"),
+            ("Stars earned", "stars"), ("Repos contributed to (1y)", "contribs")]
     parts = [
         '<path d="M23 35v-7m6 7V18m6 17V24" fill="none" stroke="#c2fa40" stroke-width="3" stroke-linecap="round"/>',
         text(48, 34, "GitHub stats", 18, LIME, 700),
@@ -63,7 +64,7 @@ def stats(root):
     for i, (label, key) in enumerate(rows):
         number = checked(r"[0-9][0-9,]*(?:\.[0-9]+)?[kKmM]?", nodes[key])
         title.append(f"{label} {number}")
-        y = 64 + 27 * i
+        y = 59 + 23 * i
         parts.extend([text(22, y, label, 14, GREY), text(258, y, number, 15, WHITE, 700, "end")])
     return card(", ".join(title), parts)
 
@@ -97,6 +98,9 @@ def streak(root):
 
 
 def refresh():
+    readme = ASSETS.parent / "README.md"
+    original = readme.read_text(encoding="utf-8")
+    updated = original
     for name, url, render in [("stats", RANK, stats), ("streak", STREAK, streak)]:
         path = ASSETS / f"github-{name}.svg"
         try:
@@ -108,7 +112,15 @@ def refresh():
             print(f"::warning::Keeping previous {name} card ({type(error).__name__})")
             continue
         path.write_text(svg, encoding="utf-8")
+        version = sha256(svg.encode("utf-8")).hexdigest()[:12]
+        updated = re.sub(
+            rf'assets/github-{name}\.svg(?:\?v=[a-zA-Z0-9]+)?(?=")',
+            f"assets/github-{name}.svg?v={version}",
+            updated,
+        )
         print(f"Updated {name}")
+    if original != updated:
+        readme.write_text(updated, encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
