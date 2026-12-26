@@ -39,6 +39,9 @@ jobs:
             exit 1
           fi
 
+      - name: Refresh GitHub rank and streak cards
+        run: python3 -B .github/scripts/profile_cards.py
+
       - name: Refresh README image cache keys
         env:
           CACHE_KEY: ${{ github.run_id }}
@@ -60,6 +63,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/github-snake.svg assets/github-snake-dark.svg
-          git diff --cached --quiet || git commit -m "chore: refresh contribution snake [skip ci]"
+          git add README.md assets/github-snake.svg assets/github-snake-dark.svg assets/github-stats.svg assets/github-streak.svg
+          git diff --cached --quiet || git commit -m "chore: refresh profile activity [skip ci]"
           git push

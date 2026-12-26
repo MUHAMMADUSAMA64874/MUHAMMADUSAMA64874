@@ -55,6 +55,11 @@ My hybrid solver won **389 games** on **1,000 expert boards**. The rules-only so
 ## 📊 GitHub activity
 
 <p align="center">
+  <img width="400" src="assets/github-stats.svg" alt="GitHub rank, commits, pull requests, issues, stars and repositories contributed to">
+  <img width="400" src="assets/github-streak.svg" alt="Total GitHub contributions, current streak and longest streak">
+</p>
+
+<p align="center">
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MUHAMMADUSAMA64874&amp;theme=github_dark" alt="GitHub contribution history for Muhammad Usama">
 </p>
 
