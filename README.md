@@ -16,6 +16,12 @@ I build **full-stack applications and AI tools** for e-commerce, reporting and d
 
 - **[Anti-slop v4.1.5](https://github.com/miqdadbadjuber/anti-slop/releases/tag/v4.1.5)** · I fixed how Live Link resolves CSS after redirects and applies screenshot masks. I also added regression tests and CI checks. Both [#83](https://github.com/miqdadbadjuber/anti-slop/pull/83) and [#87](https://github.com/miqdadbadjuber/anti-slop/pull/87) shipped in this release.
 - **[WAHA](https://github.com/devlikeapro/waha/pull/2425)** · My merged OpenAPI change lets generated clients handle messages without `mediaUrl`. I also [co-authored the MCP fix](https://github.com/devlikeapro/waha/commit/26336091a8f8b8e48c6bef22eb56f61fe13c8888) that returns HTTP 405 for unsupported GET and DELETE requests.
+- **[GitHub Readme Streak Stats #978](https://github.com/DenverCoder1/github-readme-streak-stats/pull/978)** · I proposed a workflow that checks formatting on pull requests from forks without trying to push changes back to them.
+
+### Code reviews that led to fixes
+
+- **[n8n · Quick Base](https://github.com/n8n-io/n8n/pull/48751#pullrequestreview-6516402611)** · I showed how requesting 100 records and receiving 60 could skip the next 40. The [author’s fix](https://github.com/n8n-io/n8n/commit/c5599ed4641199d3f20687cc4a6fdb133dc273ba) advances by the number of records returned and adds a regression test for that case.
+- **[CopilotKit · OpenDots](https://github.com/CopilotKit/OpenDots/pull/218#pullrequestreview-6516298202)** · I found that sending a chat message could save a recovered draft before the user chose what to do with it. The [author reproduced and fixed it](https://github.com/CopilotKit/OpenDots/pull/218#issuecomment-8103841102). Chat now waits for the user to save or discard the draft.
 
 ## 🚀 Selected projects
 
@@ -30,7 +36,7 @@ My hybrid solver won **389 of 1,000 expert games**. The rules-only solver won **
 | [Order processing · n8n](https://github.com/MUHAMMADUSAMA64874/n8n-E-commerce-Order-Processor) | Validates incoming orders, checks inventory and routes low-stock items for attention before fulfilment. |
 | [WristLab · D Watch 7](https://github.com/MUHAMMADUSAMA64874/Dwatch7) | Displays live Bluetooth telemetry and documents how I decoded the watch protocol. [Explore the dashboard and 20 games](https://muhammadusama64874.github.io/Dwatch7/). |
 | [Background removal · FastAPI](https://github.com/MUHAMMADUSAMA64874/bg-removal-service) | Reuses a single inference session to process image uploads. Includes a browser test page and Docker setup. |
-| [Hand tracking · MediaPipe](https://github.com/MUHAMMADUSAMA64874/hand_detection_game) | [Try the browser demo](https://handdetectiongamecamera.vercel.app/) with fingertip controls. It uses your camera and can show a local face snapshot at the end. |
+| [Motion Arcade · MediaPipe & Three.js](https://github.com/MUHAMMADUSAMA64874/hand_detection_game/pull/2) | [Play Fruit Frenzy and Skybound](https://handdetectiongamecamera.vercel.app/) with hand gestures. Skybound turns a selfie into an editable cartoon and saves only its style in your browser. |
 | [ESP32 controller · BLE](https://github.com/MUHAMMADUSAMA64874/Game-Contorller-ESP32) | Pairs a wireless gamepad with a PC or phone. Includes firmware, wiring instructions and a Python tester. |
 
 <details>
@@ -62,8 +68,8 @@ My hybrid solver won **389 of 1,000 expert games**. The rules-only solver won **
 ## 📊 GitHub activity
 
 <p align="center">
-  <img width="400" src="https://raw.githubusercontent.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/main/assets/github-stats.svg?v=fbd14f2be54b" alt="GitHub rank, commits, pull requests, code reviews, issues, stars and repositories contributed to">
-  <img width="400" src="https://raw.githubusercontent.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/main/assets/github-streak.svg?v=1dd6d65759e4" alt="Total GitHub contributions, current streak and longest streak">
+  <img width="400" src="https://raw.githubusercontent.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/main/assets/github-stats.svg?v=faf7394836a8" alt="GitHub rank, commits, pull requests, code reviews, issues, stars and repositories contributed to">
+  <img width="400" src="https://raw.githubusercontent.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/main/assets/github-streak.svg?v=0c2660b111e8" alt="Total GitHub contributions, current streak and longest streak">
 </p>
 
 <p align="center"><a href="https://github.com/MUHAMMADUSAMA64874#js-contribution-activity">Contribution history</a> · <a href="https://github.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/actions/workflows/snake.yml">Daily refresh</a></p>
