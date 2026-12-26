@@ -62,8 +62,8 @@ My hybrid solver won **389 of 1,000 expert games**. The rules-only solver won **
 ## 📊 GitHub activity
 
 <p align="center">
-  <img width="400" src="assets/github-stats.svg?v=8f7085807143" alt="GitHub rank, commits, pull requests, code reviews, issues, stars and repositories contributed to">
-  <img width="400" src="assets/github-streak.svg?v=fd3eb30e43d3" alt="Total GitHub contributions, current streak and longest streak">
+  <img width="400" src="https://raw.githubusercontent.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/main/assets/github-stats.svg?v=8f7085807143" alt="GitHub rank, commits, pull requests, code reviews, issues, stars and repositories contributed to">
+  <img width="400" src="https://raw.githubusercontent.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/main/assets/github-streak.svg?v=fd3eb30e43d3" alt="Total GitHub contributions, current streak and longest streak">
 </p>
 
 <p align="center"><a href="https://github.com/MUHAMMADUSAMA64874#js-contribution-activity">Contribution history</a> · <a href="https://github.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/actions/workflows/snake.yml">Daily refresh</a></p>
