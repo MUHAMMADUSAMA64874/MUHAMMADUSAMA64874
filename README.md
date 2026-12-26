@@ -59,9 +59,9 @@ My hybrid solver won **389 games** on **1,000 expert boards**. The rules-only so
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg?v=51735249521" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg?v=51735249521" />
-  <img alt="Snake eating my GitHub contributions" src="assets/github-snake.svg?v=51735249521" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg?v=51904892340" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg?v=51904892340" />
+  <img alt="Snake eating my GitHub contributions" src="assets/github-snake.svg?v=51904892340" />
 </picture>
 
 ---
