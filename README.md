@@ -1,12 +1,12 @@
-[![Muhammad Usama — Senior Full-Stack & AI Engineer](assets/profile-intro.svg)](https://muhammadusama64874.github.io/Portfolio/)
+[![Muhammad Usama — Senior Full-Stack & AI Engineer](assets/profile-intro.svg)](https://muhammadusama64874.vercel.app/)
 
 <div align="center">
 
 **Karachi, Pakistan · Available for remote work**
 
-<a href="https://muhammadusama64874.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-c2fa40?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=10110f" width="106" alt="Portfolio"></a>
+<a href="https://muhammadusama64874.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-c2fa40?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=10110f" width="106" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/muhammad-usama-5996bb24b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" width="81" alt="LinkedIn"></a>
-<a href="https://muhammadusama64874.github.io/Portfolio/n8n-hub.html"><img src="https://img.shields.io/badge/Workflows-252a34?style=for-the-badge&amp;logo=n8n&amp;logoColor=ff806b" width="115" alt="Workflows"></a>
+<a href="https://muhammadusama64874.vercel.app/n8n-hub.html"><img src="https://img.shields.io/badge/Workflows-252a34?style=for-the-badge&amp;logo=n8n&amp;logoColor=ff806b" width="115" alt="Workflows"></a>
 
 </div>
 
@@ -46,16 +46,16 @@ My hybrid solver won **389 of 1,000 expert games**. The rules-only solver won **
 
 | Project | What I built |
 | --- | --- |
-| [PDF search](https://muhammadusama64874.github.io/Portfolio/n8n-hub.html#vector-database-b03d8a39) | A 16-node RAG workflow that answers questions about PDFs using Gemini, Supabase and Claude. |
-| [Course bookings](https://muhammadusama64874.github.io/Portfolio/#project-chef-academy) | A PHP waitlist that alerts admissions on the fifth request for a full class. [Demo logic](https://github.com/MUHAMMADUSAMA64874/Portfolio/blob/main/js/booking-example.js) |
-| [Monthly reports](https://muhammadusama64874.github.io/Portfolio/#project-n8n-workflow-hub) | n8n calculates metrics in code, uses Ollama for chart data and builds a Google Slides deck. |
-| [3D workshop](https://muhammadusama64874.github.io/Portfolio/#project-seercon) | An interactive Three.js workshop with a moving crane, an exploded view and image fallbacks for devices without WebGL. |
-| [ASL prototype](https://muhammadusama64874.github.io/Portfolio/#project-asl-gesture-interpreter) | An Android app that recognises hand shapes on the phone with MediaPipe and TensorFlow Lite. |
-| [QRlytics](https://muhammadusama64874.github.io/Portfolio/#project-qrlytics) | A Laravel dashboard for editing QR destinations and tracking campaign scans. Staging preview. |
+| [PDF search](https://muhammadusama64874.vercel.app/n8n-hub.html#vector-database-b03d8a39) | A 16-node RAG workflow that answers questions about PDFs using Gemini, Supabase and Claude. |
+| [Course bookings](https://muhammadusama64874.vercel.app/#project-chef-academy) | A PHP waitlist that alerts admissions on the fifth request for a full class. [Demo logic](https://muhammadusama64874.vercel.app/js/booking-example.js) |
+| [Monthly reports](https://muhammadusama64874.vercel.app/#project-n8n-workflow-hub) | n8n calculates metrics in code, uses Ollama for chart data and builds a Google Slides deck. |
+| [3D workshop](https://muhammadusama64874.vercel.app/#project-seercon) | An interactive Three.js workshop with a moving crane, an exploded view and image fallbacks for devices without WebGL. |
+| [ASL prototype](https://muhammadusama64874.vercel.app/#project-asl-gesture-interpreter) | An Android app that recognises hand shapes on the phone with MediaPipe and TensorFlow Lite. |
+| [QRlytics](https://muhammadusama64874.vercel.app/#project-qrlytics) | A Laravel dashboard for editing QR destinations and tracking campaign scans. Staging preview. |
 
 </details>
 
-[Explore the portfolio →](https://muhammadusama64874.github.io/Portfolio/#archive) · [Browse automation workflows →](https://muhammadusama64874.github.io/Portfolio/n8n-hub.html)
+[Explore the portfolio →](https://muhammadusama64874.vercel.app/#archive) · [Browse automation workflows →](https://muhammadusama64874.vercel.app/n8n-hub.html)
 
 ## 🛠️ Tech stack
 
@@ -84,4 +84,4 @@ My hybrid solver won **389 of 1,000 expert games**. The rules-only solver won **
 
 ---
 
-<p align="center"><strong>Hiring a full-stack or AI engineer?</strong> <a href="https://www.linkedin.com/in/muhammad-usama-5996bb24b/">Connect on LinkedIn</a> · <a href="https://muhammadusama64874.github.io/Portfolio/">View my portfolio</a></p>
+<p align="center"><strong>Hiring a full-stack or AI engineer?</strong> <a href="https://www.linkedin.com/in/muhammad-usama-5996bb24b/">Connect on LinkedIn</a> · <a href="https://muhammadusama64874.vercel.app/">View my portfolio</a> · <a href="https://muhammadusama64874.vercel.app/Muhammad-Usama-CV.pdf">Download CV</a></p>
