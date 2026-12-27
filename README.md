@@ -38,7 +38,7 @@ My hybrid solver won **389 of 1,000 expert games**. The rules-only solver won **
 | [Order processing · n8n](https://github.com/MUHAMMADUSAMA64874/n8n-E-commerce-Order-Processor) | Validates incoming orders, checks inventory and routes low-stock items for attention before fulfilment. |
 | [WristLab · D Watch 7](https://github.com/MUHAMMADUSAMA64874/Dwatch7) | Displays live Bluetooth telemetry and documents how I decoded the watch protocol. [Explore the dashboard and 20 games](https://muhammadusama64874.github.io/Dwatch7/). |
 | [Background removal · FastAPI](https://github.com/MUHAMMADUSAMA64874/bg-removal-service) | Reuses a single inference session to process image uploads. Includes a browser test page and Docker setup. |
-| [Motion Arcade · MediaPipe & Three.js](https://github.com/MUHAMMADUSAMA64874/hand_detection_game/pull/2) | [Play Fruit Frenzy and Skybound](https://handdetectiongamecamera.vercel.app/) with hand gestures. Skybound turns a selfie into an editable cartoon and saves only its style in your browser. |
+| [Motion Arcade · MediaPipe & Three.js](https://github.com/MUHAMMADUSAMA64874/hand_detection_game/pull/2) | [Play Fruit Frenzy and Skybound](https://handdetectiongamecamera.vercel.app/) with hand gestures. Swipe with one finger to slice fruit or pinch to jump between islands. Camera frames stay in the browser. |
 | [ESP32 controller · BLE](https://github.com/MUHAMMADUSAMA64874/Game-Contorller-ESP32) | Pairs a wireless gamepad with a PC or phone. Includes firmware, wiring instructions and a Python tester. |
 
 <details>
