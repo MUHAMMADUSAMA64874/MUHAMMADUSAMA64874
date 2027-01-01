@@ -14,16 +14,34 @@ I build **full-stack applications and AI tools** for e-commerce, reporting and d
 
 ## 🔀 Open-source contributions
 
-- **[Anti-slop v4.1.5](https://github.com/miqdadbadjuber/anti-slop/releases/tag/v4.1.5)** · I fixed how Live Link resolves CSS after redirects and applies screenshot masks. I also added regression tests and CI checks. Both [#83](https://github.com/miqdadbadjuber/anti-slop/pull/83) and [#87](https://github.com/miqdadbadjuber/anti-slop/pull/87) shipped in this release.
-- **[WAHA](https://github.com/devlikeapro/waha/pull/2425)** · My merged OpenAPI change lets generated clients handle messages without `mediaUrl`. I also [co-authored the MCP fix](https://github.com/devlikeapro/waha/commit/26336091a8f8b8e48c6bef22eb56f61fe13c8888) that returns HTTP 405 for unsupported GET and DELETE requests.
-- **[GitHub Readme Streak Stats #978](https://github.com/DenverCoder1/github-readme-streak-stats/pull/978)** · I proposed a workflow that checks formatting on pull requests from forks without trying to push changes back to them.
-- **[GitHub Readme Stats Fast #42](https://github.com/Pranesh-2005/github-readme-stats-fast/pull/42)** · My PR clarifies that the default commit count covers the past 12 months. It updates both the visible label and the screen reader text.
+**13 merged pull requests across 10 external repositories** · [View all merged PRs](https://github.com/search?q=author%3AMUHAMMADUSAMA64874+is%3Apr+is%3Amerged+is%3Apublic+-user%3AMUHAMMADUSAMA64874&type=pullrequests)
+
+| Project | What changed |
+| --- | --- |
+| **llmman** | Each chat keeps its [unsent draft](https://github.com/llmmanorg/llmman/pull/1284) and [attachments](https://github.com/llmmanorg/llmman/pull/1358) even if you switch chats while a file is loading. A [save warning](https://github.com/llmmanorg/llmman/pull/1405) tells you whether the messages or just the chat list failed to save. |
+| **Obyflow** | The [Node.js and Python SDKs](https://github.com/Obyflow/obyflow/pull/302) now return Milvus search results even when telemetry fails to record a filter such as `id > 0`. |
+| **pyexcel** | [pyexcel-xlsxr](https://github.com/pyexcel/pyexcel-xlsxr/pull/18) reads `43879` as **18 February 2020** in a date cell and keeps it numeric in a plain cell. [pyexcel-xlsx](https://github.com/pyexcel/pyexcel-xlsx/pull/68) can filter hidden sheets in read-only mode on older versions of openpyxl. |
+| **WAHA** | [Generated clients](https://github.com/devlikeapro/waha/pull/2425) now accept messages without `mediaUrl`. I also [co-authored the MCP fix](https://github.com/devlikeapro/waha/commit/26336091a8f8b8e48c6bef22eb56f61fe13c8888) that returns HTTP 405 for unsupported GET and DELETE requests. |
+
+<details>
+<summary><strong>Six more merged PRs</strong> · Anti-slop, Lilyzono, tincan, whynot and GitHub Readme Stats Fast</summary>
+
+- **[Anti-slop v4.1.5](https://github.com/miqdadbadjuber/anti-slop/releases/tag/v4.1.5)** · I fixed [stylesheet resolution after redirects and screenshot masking](https://github.com/miqdadbadjuber/anti-slop/pull/87) and added [regression tests and CI checks](https://github.com/miqdadbadjuber/anti-slop/pull/83) for failed updates and invalid inputs.
+- **[Lilyzono](https://github.com/lilyzono-world/lilyzono/pull/118)** · The XLSX importer keeps every line of a translation when the page number spans several rows.
+- **[tincan CLI](https://github.com/bilalyazicioglu/tincan-cli/pull/218)** · Pressing Enter on an overlong message keeps the text in the editor and shows the character count and limit.
+- **[whynot](https://github.com/thecodeworm/whynot/pull/148)** · JSON output now warns when cron will split a command at an unescaped `%`.
+- **[GitHub Readme Stats Fast](https://github.com/Pranesh-2005/github-readme-stats-fast/pull/42)** · The commit count label and screen reader description now specify the default 12-month window.
+
+</details>
+
+**Proposed changes** · [Retry a failed chat save in llmman](https://github.com/llmmanorg/llmman/pull/1459) · [Check formatting on forked PRs in GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats/pull/978)
 
 ### Code reviews that led to fixes
 
-- **[PapaParse #1254](https://github.com/mholt/PapaParse/pull/1254#pullrequestreview-6516609117)** · I showed how reading a getter twice per row changed CSV values from `10, 20` to `20, 40`. I verified that the [author’s fix](https://github.com/mholt/PapaParse/pull/1254/commits/e202a095c12bb4238c40efbe68aed8ba8efe16d3) restored the original values and passed all 68 export tests.
-- **[n8n · Quick Base](https://github.com/n8n-io/n8n/pull/48751#pullrequestreview-6516402611)** · I showed how requesting 100 records and receiving 60 could skip the next 40. The [author’s fix](https://github.com/n8n-io/n8n/commit/c5599ed4641199d3f20687cc4a6fdb133dc273ba) advances by the number of records returned and adds a regression test for that case.
-- **[CopilotKit · OpenDots](https://github.com/CopilotKit/OpenDots/pull/218#pullrequestreview-6516298202)** · I found that sending a chat message could save a recovered draft before the user chose what to do with it. The [author reproduced and fixed it](https://github.com/CopilotKit/OpenDots/pull/218#issuecomment-8103841102). Chat now waits for the user to save or discard the draft.
+- **[n8n · Rename Keys](https://github.com/n8n-io/n8n/pull/47349#issuecomment-8123614659)** · I found that swapping `price.usd` and `qty` could overwrite `price`. The author [added my example as a regression test](https://github.com/n8n-io/n8n/pull/47349#issuecomment-8123837808), and I [verified the fix](https://github.com/n8n-io/n8n/pull/47349#issuecomment-8124248482) with 12 tests and three workflows.
+- **[PapaParse](https://github.com/mholt/PapaParse/pull/1254#pullrequestreview-6516609117)** · Reading a getter twice per row changed CSV values from `10, 20` to `20, 40`. I verified that the [fix](https://github.com/mholt/PapaParse/pull/1254/commits/e202a095c12bb4238c40efbe68aed8ba8efe16d3) restored the original values and passed all 68 export tests.
+- **[n8n · Quick Base](https://github.com/n8n-io/n8n/pull/48751#pullrequestreview-6516402611)** · I showed how requesting 100 records and receiving 60 could skip the next 40. The [fix](https://github.com/n8n-io/n8n/commit/c5599ed4641199d3f20687cc4a6fdb133dc273ba) advances by the number returned.
+- **[CopilotKit · OpenDots](https://github.com/CopilotKit/OpenDots/pull/218#pullrequestreview-6516298202)** · I found that sending a message could silently save a recovered draft. The [author’s fix](https://github.com/CopilotKit/OpenDots/pull/218#issuecomment-8103841102) waits for the user to save or discard it.
 
 ## 🚀 Selected projects
 
@@ -35,6 +53,7 @@ My hybrid solver won **389 of 1,000 expert games**. The rules-only solver won **
 
 | Project | What it does |
 | --- | --- |
+| [Choreographer Studio](https://github.com/MUHAMMADUSAMA64874/choreographer-studio) | Turns movement from a video into a 3D routine in the browser. [Practise a step](https://choreographer-studio.pages.dev/) by looping it, slowing it down or mirroring it. |
 | [Order processing · n8n](https://github.com/MUHAMMADUSAMA64874/n8n-E-commerce-Order-Processor) | Validates incoming orders, checks inventory and routes low-stock items for attention before fulfilment. |
 | [WristLab · D Watch 7](https://github.com/MUHAMMADUSAMA64874/Dwatch7) | Displays live Bluetooth telemetry and documents how I decoded the watch protocol. [Explore the dashboard and 20 games](https://muhammadusama64874.github.io/Dwatch7/). |
 | [Background removal · FastAPI](https://github.com/MUHAMMADUSAMA64874/bg-removal-service) | Reuses a single inference session to process image uploads. Includes a browser test page and Docker setup. |
