@@ -89,16 +89,16 @@ My hybrid solver won **389 of 1,000 expert games**. The rules-only solver won **
 ## 📊 GitHub activity
 
 <p align="center">
-  <img width="400" src="https://raw.githubusercontent.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/main/assets/github-stats.svg?v=1066a4991bb1" alt="GitHub rank, commits, pull requests, code reviews, issues, stars and repositories contributed to">
-  <img width="400" src="https://raw.githubusercontent.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/main/assets/github-streak.svg?v=dd2a7ea13117" alt="Total GitHub contributions, current streak and longest streak">
+  <img width="400" src="https://raw.githubusercontent.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/main/assets/github-stats.svg?v=4766d79b7f1c" alt="GitHub rank, commits, pull requests, code reviews, issues, stars and repositories contributed to">
+  <img width="400" src="https://raw.githubusercontent.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/main/assets/github-streak.svg?v=e91e5e12c4b8" alt="Total GitHub contributions, current streak and longest streak">
 </p>
 
 <p align="center"><a href="https://github.com/MUHAMMADUSAMA64874#js-contribution-activity">Contribution history</a> · <a href="https://github.com/MUHAMMADUSAMA64874/MUHAMMADUSAMA64874/actions/workflows/snake.yml">Daily refresh</a></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg?v=53102420395" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg?v=53102420395" />
-  <img alt="Snake eating my GitHub contributions" src="assets/github-snake.svg?v=53102420395" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg?v=53257375277" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg?v=53257375277" />
+  <img alt="Snake eating my GitHub contributions" src="assets/github-snake.svg?v=53257375277" />
 </picture>
 
 ---
